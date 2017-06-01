@@ -10,8 +10,8 @@ With the Android setup editing this project should be simple enough if you are f
 `422Project2/OnTRCK/app/src/main/res/layout/`
 
 **If you are interested in fiddling with the colors look here:**
-`422Project2/OnTRCK/app/src/main/res/values/`
-(Look for a file called colors.xml)
+`422Project2/OnTRCK/app/src/main/res/values/colors.xml`
+
 
 ## More Specifically
 ### **TODO:** List off all of the files and what they do?
