@@ -1,9 +1,8 @@
-#Walkthrough
 
 Once the app loads up, you will be able to choose between 4 or 5 options.
 *PICTURE HERE*
 
-###To schedule an event choose the option at the top "Schedule" and follow the prompts.
+##To schedule an event choose the option at the top "Schedule" and follow the prompts.
 1. Choose the day of the event.
 2. Choose the starting time of your event.
 3. And give your event a name.
