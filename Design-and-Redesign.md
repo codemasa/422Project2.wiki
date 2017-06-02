@@ -10,7 +10,7 @@ When we began this project we wanted to provide the easiest way to schedule and 
 * Easy Rescheduling (Dentist appointment during lunch? No problem!)
 
 ## Current Progress:
-We currently have an easy to use calendar app that will allow you to make, save, and search for events.
+We currently have an easy to use calendar app that will allow you to make, save, and search for events. (Which was our desired minimum viable product.)
 
 ## Future Features:
 * Read/Write to user's Google or other networked calendar.
