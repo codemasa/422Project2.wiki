@@ -31,7 +31,9 @@
 
 
 
+  
+  
 
-* P.s. Clone this repo, use Android Studio, open onTRCK, build APK.
+* Psst. Clone this repo, use Android Studio, open onTRCK, build APK.
 
 
