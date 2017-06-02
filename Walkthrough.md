@@ -1,6 +1,4 @@
-
-Once the app loads up, you will be able to choose between 4 or 5 options.
-*PICTURE HERE*
+Once the app loads up, you will be able to choose between 5 scheduling options.
 
 ## To schedule an event choose "Schedule Appointment" 
 And just follow the prompts:
