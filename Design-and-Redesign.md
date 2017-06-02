@@ -12,7 +12,7 @@ When we began this project we wanted to provide the easiest way to schedule and 
 * Easy Rescheduling (Dentist appointment during lunch? No problem!)
 
 ## Current Progress:
-We currently have an easy to use calendar app that will allow you to make and save events.
+We currently have an easy to use calendar app that will allow you to make, save, and search for events.
 
 ## Future Features:
 * We have tested the voice recognition, and it works but it is not currently integrated.
