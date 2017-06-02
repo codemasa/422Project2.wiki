@@ -1,5 +1,3 @@
-# Design
-
 We used Java in Android Studio to design our Android App.
 
 ------
