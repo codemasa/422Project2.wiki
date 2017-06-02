@@ -21,8 +21,8 @@ And just follow the prompts:
 3. Tell us which event was cancelled.
 4. Enjoy your free time!
 
-## Show schedule
+## Show Schedule
 For when you want to see what you have scheduled.
-1. Choose "Show schedule"
+1. Choose "Show Schedule"
 2. Pick a day to check.
 3. Know things!
