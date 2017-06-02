@@ -34,12 +34,12 @@
   
       
       
-###     
-###    
-###    
-###   
-###   
-###    
+##     
+##    
+##    
+##   
+##   
+##    
 * Psst. Clone this repo, use Android Studio, open onTRCK, build APK.
 
 
