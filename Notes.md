@@ -1,0 +1,1 @@
+Our notes and other files can be found [here](https://github.com/codemasa/422Project2/blob/master/Other%20Files/README.md)
