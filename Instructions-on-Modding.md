@@ -22,8 +22,11 @@ With the Android setup editing this project should be simple enough if you are f
 # More Specifically
 * The main menu is created using the MainActivity.java file in conjunction with activity_main.xml
 * When scheduling a task, these pages are used in this order:
-1. **Code:** ShedulePage.java   **Layout:** shedule_page.xml
-2. **Code:** SecondSchedulePage.java **Layout:** second_schedule_page.xml
-3. **Code:** EndTimeSchedulePage.java **Layout:** end_time_schedule_page.xml
+1. **Code:** ShedulePage.java   
+**Layout:** shedule_page.xml
+2. **Code:** SecondSchedulePage.java  
+**Layout:** second_schedule_page.xml
+3. **Code:** EndTimeSchedulePage.java  
+**Layout:** end_time_schedule_page.xml
 4. **Code:** InsertEvent.java  (This file just saves the input and does not have a display.)
 * **TO-DO:** List other features.
