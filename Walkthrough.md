@@ -8,16 +8,13 @@ And just follow the prompts:
 4. Choose when you expect your event to end.
 5. Profit!
 
-## You can also search through your scheduled events!
-1. I haven't tried this part.
-2. Does this do anything yet?
-3. Finding!
 
 ## If your plans fall through, you can remove your event too.
 1. Make an event.
-2. Click the button for removing an event.
-3. Tell us which event was cancelled.
-4. Enjoy your free time!
+2. Click on show event  
+3. Select the day the event is on.
+4. Tell us which event was cancelled.
+5. Enjoy your free time!
 
 ## Show Schedule
 For when you want to see what you have scheduled.
