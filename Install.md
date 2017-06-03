@@ -4,7 +4,7 @@
 (NOTE! App was designed on the Nougat operating systems, if others are used results may vary)
 * Browse to this page with your android phone.
 
-* Click this [link]() to download the APK to your phone.
+* Click this [link](https://github.com/codemasa/422Project2/blob/master/OnTRCK.apk) to download the APK to your phone.
 
 * Turn on the ability to install third party software on your phone. (Instructions on how to do this can be found on-line.)
 
@@ -14,7 +14,7 @@
 
 
 ## Option 2: Use an emulator!
-* Download our APK file [here]().
+* Download our APK file [here](https://github.com/codemasa/422Project2/blob/master/OnTRCK.apk).
 
 * Download and install an Android emulator such as [BlueStacks](http://www.bluestacks.com) or [NOX](https://www.bignox.com)
 
@@ -42,5 +42,4 @@
 ##   
 ##    
 * Psst. Clone this repo, use Android Studio, open onTRCK, build APK.
-
 
