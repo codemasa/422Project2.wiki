@@ -11,7 +11,7 @@ And just follow the prompts:
 
 ## If your plans fall through, you can remove your event too.
 1. Make an event.
-2. Click on show event  
+2. Click on "Show Schedule"  
 3. Select the day the event is on.
 4. Tell us which event was cancelled.
 5. Enjoy your free time!
