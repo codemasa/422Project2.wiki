@@ -1,6 +1,7 @@
 # How to Install onTRCK
 
-## Option 1: Use your phone!
+## Option 1: Use your phone!  
+(NOTE! App was designed on the Nougat operating systems, if others are used results may vary)
 * Browse to this page with your android phone.
 
 * Click this [link]() to download the APK to your phone.
